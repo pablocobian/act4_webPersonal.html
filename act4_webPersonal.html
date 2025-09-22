@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Mi pagina personal</title>
+        <style>
+            header{
+                background-color:rgb(201, 44, 44);
+                background-position: 50% 60%;
+                color: black ;
+                text-align: center;
+                padding: 20px;
+            }
+            body {
+                background-color:rgb(36, 36, 36);
+                font-family: Arial, sans-serif;
+                margin: 0;
+                padding: 0;
+                line-height: 1.6;
+            }
+            h1,h2,h3{
+                color: rgb(0, 0, 0);
+            }
+            th{
+                color: black;
+            }
+            i{
+                color:black;
+
+            }
+            aside{
+                color:beige
+            }
+            section{
+                color: white;
+            }
+             nav ul{
+                list-style: none;
+                padding: 0;
+            }
+            nav ul li {
+                display: inline;
+                margin:0 15px;
+            }
+            nav ul li a{
+                color: white;
+                text-decoration: none;
+                font-weight: bold;
+            }
+            nav ul li a:hover{
+                color:rgb(58, 173, 208);
+            }
+            .contenedor1{
+                background-color: rgb(169, 132, 76);
+                display: flex;
+                justify-content: space-around;
+                border: 2px solid black;
+                margin-bottom: 15px;
+                padding: 15px;
+            }
+            .contenedor1 ul{
+                list-style-type: none;
+                padding: 0;
+            }
+            .contenedor1 ul li{
+                margin:5px 0;
+            }
+              .contenedor2{
+                background-color: rgb(169, 132, 76);
+                display: flex;
+                justify-content: space-around;
+                border: 2px solid black;
+                margin-bottom: 15px;
+                padding: 15px;
+            }
+            .contenedor2 ul{
+                list-style-type: none;
+                padding: 0;
+            }
+            .contenedor2 ul li{
+                margin:5px 0;
+            }
+             .contenedor3{
+                background-color: rgb(169, 132, 76);
+                display: flex;
+                justify-content: space-around;
+                border: 2px solid black;
+                margin-bottom: 15px;
+                padding: 15px;
+            }
+            .contenedor3 ul{
+                list-style-type: none;
+                padding: 0;
+            }
+            .contenedor3 ul li{
+                margin:5px 0;
+            }
+            main{
+                padding: 15px;
+            }
+            table{
+                background-color: rgb(169, 132, 76);
+                background-size: contain;
+                display: flex;
+                border: 2px solid black;
+                margin-bottom: 50px;
+                padding: 15px;               
+            }
+            td{
+                color:white;
+            }
+            footer{
+                background-color: rgb(201, 44, 44);
+                text-align: center;
+                color:white;
+                padding: 10px;
+            }
+        </style>
+    </head>
+    <body>
+        <header> 
+           <h1>Mi pagina personal</h1>
+           <h3>Creado por: Pablo Cobián</h3>
+            <nav>
+            <ul> <!--li*3>a-->
+                <li><a href="#tabla">Datos</a></li>
+                <li><a href="#gustos">Gustos</a></li>
+                <li><a href="#prefe">Preferencias</a></li>
+                <li><a href="#hobbies">Hobbies</a></li>
+            </ul>
+          </nav> 
+        </header>
+        <main>
+        <section>
+         <img src="images/Imagen de WhatsApp 2025-09-21 a las 18.04.37_73fa2946.jpg" alt="Foto personal" width="200">
+           <p>
+          ¡Hola! Mi nombre es <strong>Pablo Cobián</strong>.  
+           Soy estudiante de <em>Entornos virtuales y negocios digitales</em> y me apasiona el 
+           <u>diseño</u>, el <mark>ejercicio</mark> y la <b>superación</b>.  
+            En esta página conocerás un poco más sobre mí.
+          </p>
+           <p>Nací en <em>León</em> creciendo en una colonia demasiado tranquila pero rodeada de colonias peligrosas, 
+            mi familia influyo mucho en mi crecimiento acádemico, personal. Somos 4 hijos, siendo el menor de estos. 
+            Mi papá me enseño que tengo que tener prioridades, ademas de siempre ayudar a los demás en lo que necesiten.</p>          
+           </section>
+            <h3 id="tabla"><b>Datos personales</b> </h3>
+    <table border="1" cellpadding="10">
+        <tr>
+            <th><b>Dato</b></th>
+            <th><b>Información</b></th>
+        </tr>
+        <tr>
+            <td><i><b>Nombre</i></b></td>
+            <td>Pablo Cobián</td>
+        </tr>
+        <tr>
+            <td><i><b>Edad</b></i></td>
+            <td>20 años</td>
+        </tr>
+        <tr>
+            <td><i><b>Ciudad</b></i></td>
+            <td>León</td>
+        </tr>
+       <tr>
+            <td><i><b>Red social</b></i></td>
+            <td><a href="https://www.instagram.com/p.cobiann/" target="_blank">Ir a Instagram</a> </td>
+        </tr>
+    </table>
+        <aside>
+            <div class="contenedor1">
+               <li><h2 id="gustos"><b>Gustos</b></h2></li>
+                 <ul>
+                    <i><b>Música</b></i>
+                    <li>Trap argentina</li>
+                    <li>Trap americana</li>
+                    <li>Pop</li>
+                    <li>Hip hop</li>
+                    <li>Regueton</li>
+                    <li>Boleros</li>
+                    <li>Cumbias</li>
+                 </ul>
+                 <ul>
+                    <i><b>Comida</b></i>
+                    <li>Pozole verde</li>
+                    <li>Tacos de pastor</li>
+                    <li>Enchiladas verdes</li>
+                    <li>Boneless</li>
+                    <li>Bistec oriental</li>
+                    <li>Hamburguesa</li>
+                    <li>Pizza</li>
+                 </ul>
+                 <ul>
+                    <i><b>Películas</b></i>
+                    <li>Spiderman</li>
+                    <li>Avengers</li>
+                    <li>Cars</li>
+                    <li>Aviones</li>
+                    <li>Toy Story</li>
+                    <li>Ratatouille</li>
+                    <li>Rápidos y furiosos 4</li>
+                 </ul>
+                 </ul>
+            </div>
+        </aside>
+        <aside>
+            <div class="contenedor2">
+               <li><h2 id="prefe"><b>Preferencias</b></h2></li>
+                 <ul>
+                    <i><b>Diseño</b></i>
+                    <li>Minimalista</li>
+                    <li>Moderno</li>
+                    <li>Vintage</li>
+                 </ul>
+                 <ul>
+                    <i><b>Compañía</b></i>
+                    <li>Coby</li>
+                    <li>Familia</li>
+                    <li>Amigos</li>
+                 </ul>
+                 <ul>
+                    <i><b>Estilos de ropa</b></i>
+                    <li>Urbano</li>
+                    <li>Formal</li>
+                    <li>Retro</li>
+                 </ul>
+                 </ul>
+            </div>
+        </aside>
+        <aside>
+            <div class="contenedor3">
+               <li><h2 id="hobbies"><b>Hobbies</b></h2></li>
+                 <ul>
+                    <i><b>Deportes</b></i>
+                    <li>Gimnasio</li>
+                    <li>Fútbol</li>
+                    <li>Senderismo</li>
+                 </ul>
+                 <ul>
+                    <i><b>Artes</b></i>
+                    <li>Dibujar</li>
+                    <li>Fotogrrafía</li>
+                    <li>Danza</li>
+                 </ul>
+                 <ul>
+                    <i><b>Tecnología</b></i>
+                    <li>Jugar</li>
+                    <li>Diseñar</li>
+                    <li>Conocer</li>
+                 </ul>
+                 </ul>
+            </div>
+        </aside>
+        </main>
+        <footer>
+            <nav>
+           <p> &copy; 2025 Web info de Pablo Cobián | Contacto: pablocobian.05@gmail.com</p>
+          </nav>
+        </footer>
+    </body>
+</html>
